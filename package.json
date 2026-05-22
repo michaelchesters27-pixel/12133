@@ -1,0 +1,13 @@
+{
+  "name": "xauusd-hourly-engine-auto-bridge-v11",
+  "version": "11.0.0",
+  "private": true,
+  "description": "Hourly Engine V11 scanner - H1 reference, M5 confirmation, H4/H1 bias, structure stops, pending stop bridge, and optional news protection.",
+  "scripts": {
+    "build": "echo 'Static build ready'"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {}
+}
